@@ -1,4 +1,4 @@
-# A. LIST OF FUNCTIONS
+## A. LIST OF FUNCTIONS
 
 |Sl. No| Functions |
 |-----|---------|
@@ -13,5 +13,5 @@
 |9|Identify the obstacles in between and change the path|
 |10|Identify the process completion|
 
-# B. FUNCTION TREE 
+## B. FUNCTION TREE 
 
