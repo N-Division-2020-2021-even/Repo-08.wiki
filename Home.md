@@ -1,1 +1,1 @@
-Welcome to the Repo-08 wiki!
+Welcome to the Team 8 Engineering-Exploration Wiki
