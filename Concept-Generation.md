@@ -1,6 +1,6 @@
-## A. LIST OF FUNCTIONS
+# A. LIST OF FUNCTIONS
 
-|Sl.No|Functions|
+|Sl. No| Functions |
 |-----|---------|
 |1|Detect the box position|
 |2|Hold the box|
