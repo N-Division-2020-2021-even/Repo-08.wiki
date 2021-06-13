@@ -1,4 +1,4 @@
-# A. LIST OF FUNCTIONS
+## A. LIST OF FUNCTIONS
 
 |Sl.No|Functions|
 |-----|---------|
